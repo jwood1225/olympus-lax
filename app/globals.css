@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-titans-green-dark: #1B5E20;
+  --color-titans-green: #2D7D32;
+  --color-titans-green-mid: #388E3C;
+  --color-titans-green-light: #81C784;
+  --color-titans-green-pale: #E8F5E9;
+}
+
+body {
+  background-color: #ffffff;
+}
